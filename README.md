@@ -34,7 +34,7 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 ### 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=byteakif&show_icons=true&theme=radium&hide_border=true" alt="GitHub İstatistikleri" />
+  <img src="https://github-readme-stats.vercel.app/api?username=byteakif&show_icons=true&theme=radium&hide_border=true"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=byteakif&theme=radium&hide_border=true" alt="GitHub Streak" />
 </p>
 
