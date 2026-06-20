@@ -10,9 +10,20 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 ### 🛠️ Yetenekler ve Teknolojiler
 
 **Diller & Araçlar:**
+**Diller & Araçlar:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+)
 
 **Uzmanlık Alanları**
 - **Tersine Mühendislik**
@@ -34,7 +45,7 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 ### 📊 GitHub İstatistikleri
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=byteakif&show_icons=true&theme=radium&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=byteakif&hide=contribs,prs"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=byteakif&theme=radium&hide_border=true" alt="GitHub Streak" />
 </p>
 
