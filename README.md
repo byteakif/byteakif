@@ -10,6 +10,7 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 ### 🛠️ Yetenekler ve Teknolojiler
 
 **Diller & Araçlar:**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
