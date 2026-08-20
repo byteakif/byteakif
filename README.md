@@ -13,7 +13,7 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -41,17 +41,6 @@ Python otomasyonları, oyun tersine mühendisliği , Android sistem modifikasyon
 
 
 * 📱 **GODOT JOYSTİCK CONTROL:** Godot engine için hazır joystick kontrol sistemi.
-
----
-
-### 📊 GitHub İstatistikleri
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=byteakif&hide=contribs,prs"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=byteakif&theme=radium&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
 
 ### 📫 Bana Ulaşın
 
